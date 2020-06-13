@@ -40,7 +40,15 @@ B. No tan recomendado
 
 `binding.user_name_text_view`
 
+## Nombramiento de variables de tipo observables
 
+Si estamos usando las herramientas que brinda android jetpack entonces muy seguramente tengamos que usar observables con la definicion de MutableLiveData. Este tipo de variables se usan en la capa de presentacion. La convencion mas acertada para hacer referencia a ellas sera de la siguiente manera:
+Ej:
+A. Preferiblemente 
+`userLoadedLiveData`
+
+B. No tan recomendado
+`userLoadedLD` ó `userLoaded` ó `liveDataUserLoaded`
 
 [[Nombre de la página a enlazar]] : Enlace a una página del Wiki
 [Texto de enlace externo](http://www.destinodelenlace.com) : Enlace a un destino externo a la Wiki
