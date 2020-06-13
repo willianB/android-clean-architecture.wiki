@@ -3,7 +3,7 @@ Inicios de una guía de estilos para estandarizar el desarrollo en Android.
 ##### Tabla de contenido
 
 * [Nombramiento](#Nombramiento)  
-* [Variables con el uso de dataBinding](#Variables)  
+* [Variables con el uso de dataBinding](#Nombramiento-de-variables-de-tipo-observables)  
 
 
 
