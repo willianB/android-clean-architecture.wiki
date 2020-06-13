@@ -17,9 +17,11 @@ Ej:
 la referencia del `TextView` en la clase seria de la siguiente manera:
 
 A. Preferiblemente
+
  `userNameTextView`
 
 B. No tan recomendado
+
 `userName` ó `textViewUserName`
 
 En el ejemplo B no hace una buena referencia de tal forma que cuando estamos haciendo el auto completado en el ide de preferencia, podríamos tener muchos elementos visuales de ese tipo y los listaría todos. En caso contrario el ejemplo A tendríamos un mejor filtro en el autocompletado y mas que eso en la calidad y consistencia de código.
