@@ -10,24 +10,22 @@ Inicios de una guia de estilos para estandarizar el desarrollo en android.
 
 
 ## Nombramiento
-Los nombres descriptivos y consistentes hacen que el software sea más fácil de leer y comprender
+Los nombres descriptivos y consistentes hacen que el software sea más fácil de leer y comprender.
+
 El nombramiento de variables que hacen referencia a elementos visuales preferiblemente deberían llamarse en primera instancia con el nombre de la variable y luego el tipo de elemento visual que es:
 
 Ej:
 
 * Si el elemento visual fuese un `TextView` con referencia al nombre de un usuario
-la referencia del `TextView` en la clase la definición seria de la siguiente manera:
+la referencia del `TextView` en la clase seria de la siguiente manera:
 
-- Preferiblemente
+A. Preferiblemente
  `userNameTextView`
 
-
-esto le dice al desarrollador que lee el codigo inmediatamente que la variable hace referencia a un componente de tipo `TextView` 
-
-- No tan recomendado
+B. No tan recomendado
 `userName` ó `textViewUserName`
 
-Un ejemplo se no hacer una buena referencia seria cuando estamos haciendo el auto completado en el ide de preferencia, tendríamos mas consistencia ya que podríamos tener muchos elementos visuales de ese tipo y los listaría todos.
+En el ejemplo B no hace una buena referencia de tal forma que cuando estamos haciendo el auto completado en el ide de preferencia, podríamos tener muchos elementos visuales de ese tipo y los listaría todos. En caso contrario el ejemplo A tendríamos un mejor filtro en el autocompletado y mas que eso en la calidad y consistencia de código.
 
 [[Nombre de la página a enlazar]] : Enlace a una página del Wiki
 [Texto de enlace externo](http://www.destinodelenlace.com) : Enlace a un destino externo a la Wiki
