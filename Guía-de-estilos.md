@@ -3,6 +3,7 @@ Inicios de una guía de estilos para estandarizar el desarrollo en Android.
 ##### Tabla de contenido
 
 * [Nombramiento](#Nombramiento)  
+* [Variables con el uso de dataBinding](#Variables)  
 
 
 
@@ -28,7 +29,7 @@ En el ejemplo B no hace una buena referencia de tal forma que cuando estamos hac
 
 Hay que tener en cuenta que si no se esta haciendo uso de dataBinding los elementos definidos en el respectivo layout.xml tendran el estandar de nomenclatura **snake_case**, pero recordad que solo en ese caso y la referencia en la clase se realizara mediante nomenclatura **camelCase**.
 
-## Nombramiento de variables con el uso de dataBinding
+## Variables
 
 Si estamos haciendo uso de dataBinding los elementos del layout.xml  deberian seguir el estandar de nomenclatura **camelCase**, esto debido a que a estas variables se pueden acceder sin la necesidad de hacer referencias ni creacion de variables extra. De tal forma que si hacemos un llamado a una variable:
 
