@@ -1,9 +1,6 @@
 Inicios de una guia de estilos para estandarizar el desarrollo en android.
 
-### Tabla de contenido
-
-
-##### Table of Contents  
+##### Tabla de contenido
 
 * [Nombramiento](#Nombramiento)  
 
