@@ -1,1 +1,1 @@
-Welcome to the android-clean-architecture wiki!
+Bienvenido a la guía de arquitectura limpia para el desarrollo Android
