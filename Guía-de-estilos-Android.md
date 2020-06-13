@@ -1,4 +1,4 @@
-Inicios de una guia de estilos para estandarizar el desarrollo en android.
+Inicios de una guía de estilos para estandarizar el desarrollo en Android.
 
 ##### Tabla de contenido
 
@@ -7,8 +7,7 @@ Inicios de una guia de estilos para estandarizar el desarrollo en android.
 
 
 ## Nombramiento
-Los nombres descriptivos y consistentes hacen que el software sea más fácil de leer y comprender.
-
+Los nombres descriptivos y consistentes hacen que el software sea más fácil de leer, comprender y estandarizar código.
 El nombramiento de variables que hacen referencia a elementos visuales preferiblemente deberían llamarse en primera instancia con el nombre de la variable y luego el tipo de elemento visual que es:
 
 Ej:
