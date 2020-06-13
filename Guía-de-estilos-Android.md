@@ -13,7 +13,7 @@ El nombramiento de variables que hacen referencia a elementos visuales preferibl
 
 Ej:
 
-* Si el elemento visual fuese un `TextView` con referencia al nombre de un usuario
+* Si el elemento visual fuese un `TextView` con referencia al nombre de un usuario,
 la referencia del `TextView` en la clase seria de la siguiente manera:
 
 A. Preferiblemente
@@ -25,6 +25,22 @@ B. No tan recomendado
 `userName` ó `textViewUserName`
 
 En el ejemplo B no hace una buena referencia de tal forma que cuando estamos haciendo el auto completado en el ide de preferencia, podríamos tener muchos elementos visuales de ese tipo y los listaría todos. En caso contrario el ejemplo A tendríamos un mejor filtro en el autocompletado y mas que eso en la calidad y consistencia de código.
+
+Hay que tener en cuenta que si no se esta haciendo uso de dataBinding los elementos definidos en el respectivo layout.xml tendran el estandar de nomenclatura **snake_case**, pero recordad que solo en ese caso y la referencia en la clase se realizara mediante nomenclatura **camelCase**.
+
+## Nombramiento de variables con el uso de dataBinding
+
+Si estamos haciendo uso de dataBinding los elementos del layout.xml  deberian seguir el estandar de nomenclatura **camelCase**, esto debido a que a estas variables se pueden acceder sin la necesidad de hacer referencias ni creacion de variables extra. De tal forma que si hacemos un llamado a una variable:
+
+A. Preferiblemente
+
+`binding.userNameTextView`
+
+B. No tan recomendado
+
+`binding.user_name_text_view`
+
+
 
 [[Nombre de la página a enlazar]] : Enlace a una página del Wiki
 [Texto de enlace externo](http://www.destinodelenlace.com) : Enlace a un destino externo a la Wiki
