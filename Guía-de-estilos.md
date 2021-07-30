@@ -59,6 +59,8 @@ B. No tan recomendado
 
 ## Logs
 
+`Log.d("MainActivity", "Hello World");`
+
 Los mensajes son una potente herramienta de depuración que puede utilizar para comprobar los valores, las rutas de ejecución y las excepciones de informes
 
 Las partes de Log son:
