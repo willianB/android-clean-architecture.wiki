@@ -61,6 +61,24 @@ B. No tan recomendado
 _Texto_ : Texto en cursiva
 
 
+## Logs
+
+Los mensajes son una potente herramienta de depuración que puede utilizar para comprobar los valores, las rutas de ejecución y las excepciones de informes
+
+Las partes de Log son:
+
+Log: La Logclase para enviar mensajes de registro al panel de Logcat.
+d: La configuración del nivel de depuraciónLog para filtrar la visualización de mensajes de registro en el panel Logcat. Otros niveles de registro son epor error , wpor Advertir y ide Información .
+"MainActivity": El primer argumento es una etiqueta que se puede utilizar para filtrar mensajes en el panel de Logcat. Este es comúnmente el nombre del Activityque se origina el mensaje. Sin embargo, puede hacer que esto sea útil para la depuración.
+Por convención, las etiquetas de registro se definen como constantes para Activity:
+
+
+`private static final String LOG_TAG = MainActivity.class.getSimpleName();`
+
+
+"Hello world": El segundo argumento es el mensaje real.
+
+
 ### Texto : Título pequeño
 [[Nombre de la página a enlazar]] : Enlace a una página del Wiki
 
