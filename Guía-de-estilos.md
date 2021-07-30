@@ -66,6 +66,7 @@ Los mensajes son una potente herramienta de depuración que puede utilizar para 
 Las partes de Log son:
 
 Log: La Logclase para enviar mensajes de registro al panel de Logcat.
+
 d: La configuración del nivel de depuraciónLog para filtrar la visualización de mensajes de registro en el panel Logcat. 
 Otros niveles de registro son **e **por error , **w **por Advertir y **i **de Información .
 
