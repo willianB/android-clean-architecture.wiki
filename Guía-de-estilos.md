@@ -68,6 +68,7 @@ Las partes de Log son:
 Log: La Logclase para enviar mensajes de registro al panel de Logcat.
 
 d: La configuración del nivel de depuraciónLog para filtrar la visualización de mensajes de registro en el panel Logcat. 
+
 Otros niveles de registro son **e **por error , **w **por Advertir y **i **de Información .
 
 "MainActivity": El primer argumento es una etiqueta que se puede utilizar para filtrar mensajes en el panel de Logcat. 
